@@ -4,6 +4,8 @@ This repo contains a small Streamlit app for inspecting a single audio sample fr
 
 The app is designed for model introspection rather than batch inference. It lets you pick a dataset row, download and cache the source audio locally, run a forward pass, and visualize intermediate representations from the model.
 
+Public app: https://aves2-eat-explorer.streamlit.app
+
 ## What The App Shows
 
 - Audio playback for the selected sample
